@@ -235,20 +235,6 @@ a{color:#3F5233}a:hover{color:#2B3A22}
 <figure style="flex: 0 1 calc((100% - 56px) / 3); min-width: min(300px, 100%); box-sizing: border-box; margin: 0; background: #FBF8F1; border: 1px solid #DDD2BA; border-radius: 16px; overflow: hidden">
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px">
 <div style="position: relative">
-<img src="images/toiture-avant.jpg" alt="Toiture en plaques translucides usées et tuiles cassées" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 45% center">
-<span style="position: absolute; left: 10px; top: 10px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; background: #F4EEE1; color: #2B2A22">Avant</span>
-</div>
-<div style="position: relative">
-<img src="images/toiture-apres.jpg" alt="Toiture refaite en plaques ondulées neuves" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% center">
-<span style="position: absolute; left: 10px; top: 10px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; background: #3F5233; color: #FFFFFF">Après</span>
-</div>
-</div>
-<figcaption style="padding: 14px 18px"><strong>Réfection de toiture</strong></figcaption>
-</figure>
-
-<figure style="flex: 0 1 calc((100% - 56px) / 3); min-width: min(300px, 100%); box-sizing: border-box; margin: 0; background: #FBF8F1; border: 1px solid #DDD2BA; border-radius: 16px; overflow: hidden">
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px">
-<div style="position: relative">
 <img src="images/cuisine-avant.jpg" alt="Cuisine en travaux, mur ouvert sous le carrelage" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 40% center">
 <span style="position: absolute; left: 10px; top: 10px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; background: #F4EEE1; color: #2B2A22">Avant</span>
 </div>
@@ -352,6 +338,25 @@ a{color:#3F5233}a:hover{color:#2B3A22}
 <p style="margin: 20px 0 0; font-size: 19px">Ils sont motivés, ils ne râlent jamais, et ils s'appellent tous Jérôme. Le chef, lui, montre où poser la pierre.</p>
 <p style="margin: 16px 0 0; color: #4A4636">Plus sérieusement&nbsp;: Only Djé, c'est un seul artisan, qui suit votre chantier du premier message à la dernière finition.</p>
 </div>
+</section>
+
+<section id="avis" aria-labelledby="avis-titre" style="max-width: 900px; margin: 0 auto; padding: 96px 24px 0">
+<p style="margin: 0 0 8px; text-align: center; font-family: 'Caveat', cursive; font-size: 26px; color: #3F5233">un mot sur le chantier, ça fait toujours plaisir</p>
+<h2 id="avis-titre" style="margin: 0 0 16px; text-align: center; font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(32px, 4vw, 48px)">Votre avis compte</h2>
+<p style="margin: 0 auto 28px; max-width: 640px; text-align: center">Vous avez fait appel à moi ? Racontez en quelques lignes comment ça s'est passé. Je lis chaque avis personnellement : il n'est publié sur le site qu'avec votre accord.</p>
+<form action="https://formspree.io/f/xwlbprpv" method="POST" aria-label="Votre avis compte" style="background: #FBF8F1; border: 1px solid #DDD2BA; border-radius: 20px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Prénom et initiale du nom<input type="text" name="nom" required autocomplete="given-name" style="font: inherit; padding: 12px; border: 1px solid #B9AD92; border-radius: 10px; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Commune<input type="text" name="ville" autocomplete="address-level2" style="font: inherit; padding: 12px; border: 1px solid #B9AD92; border-radius: 10px; background: #FFFFFF"></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Type de travaux<select name="type_de_travaux" style="font: inherit; padding: 12px; border: 1px solid #B9AD92; border-radius: 10px; background: #FFFFFF"><option>Rénovation</option><option>Maçonnerie</option><option>Étanchéité</option><option>Construction</option><option>Espaces verts</option><option>Autre</option></select></label>
+<fieldset style="grid-column: 1 / -1; border: 0; margin: 0; padding: 0; position: relative"><legend style="font-weight: 500; font-size: 15px; padding: 0; margin-bottom: 6px">Votre note</legend><div style="display: flex; gap: 6px"><label style="cursor: pointer; font-size: 30px; line-height: 1; color: #3F5233"><input type="radio" name="note" value="1" required style="position: absolute; opacity: 0; width: 1px; height: 1px" onchange="var s=this.form.querySelectorAll('.etoile');for(var k=0;k<s.length;k++)s[k].textContent=k<1?'★':'☆'"><span class="etoile" aria-hidden="true">☆</span><span style="position: absolute; left: -9999px">1 étoile(s) sur 5</span></label><label style="cursor: pointer; font-size: 30px; line-height: 1; color: #3F5233"><input type="radio" name="note" value="2" required style="position: absolute; opacity: 0; width: 1px; height: 1px" onchange="var s=this.form.querySelectorAll('.etoile');for(var k=0;k<s.length;k++)s[k].textContent=k<2?'★':'☆'"><span class="etoile" aria-hidden="true">☆</span><span style="position: absolute; left: -9999px">2 étoile(s) sur 5</span></label><label style="cursor: pointer; font-size: 30px; line-height: 1; color: #3F5233"><input type="radio" name="note" value="3" required style="position: absolute; opacity: 0; width: 1px; height: 1px" onchange="var s=this.form.querySelectorAll('.etoile');for(var k=0;k<s.length;k++)s[k].textContent=k<3?'★':'☆'"><span class="etoile" aria-hidden="true">☆</span><span style="position: absolute; left: -9999px">3 étoile(s) sur 5</span></label><label style="cursor: pointer; font-size: 30px; line-height: 1; color: #3F5233"><input type="radio" name="note" value="4" required style="position: absolute; opacity: 0; width: 1px; height: 1px" onchange="var s=this.form.querySelectorAll('.etoile');for(var k=0;k<s.length;k++)s[k].textContent=k<4?'★':'☆'"><span class="etoile" aria-hidden="true">☆</span><span style="position: absolute; left: -9999px">4 étoile(s) sur 5</span></label><label style="cursor: pointer; font-size: 30px; line-height: 1; color: #3F5233"><input type="radio" name="note" value="5" required style="position: absolute; opacity: 0; width: 1px; height: 1px" onchange="var s=this.form.querySelectorAll('.etoile');for(var k=0;k<s.length;k++)s[k].textContent=k<5?'★':'☆'"><span class="etoile" aria-hidden="true">☆</span><span style="position: absolute; left: -9999px">5 étoile(s) sur 5</span></label></div></fieldset>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Votre avis<textarea name="avis" required rows="5" style="font: inherit; padding: 12px; border: 1px solid #B9AD92; border-radius: 10px; background: #FFFFFF; resize: vertical"></textarea></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Votre adresse e-mail (facultatif, elle ne sera jamais publiée)<input type="email" name="email" autocomplete="email" style="font: inherit; padding: 12px; border: 1px solid #B9AD92; border-radius: 10px; background: #FFFFFF"></label>
+<label style="grid-column: 1 / -1; display: flex; gap: 10px; align-items: flex-start; font-size: 15px"><input type="checkbox" name="accord_publication" value="oui" required style="margin-top: 4px; width: 18px; height: 18px; flex: none"><span>J'accepte que mon avis soit publié sur le site, avec mon prénom et ma commune.</span></label>
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<input type="hidden" name="_subject" value="Nouvel avis client – site Only Djé">
+<button type="submit" style="grid-column: 1 / -1; justify-self: start; font: inherit; font-weight: 600; background: #3F5233; color: #FFFFFF; border: 0; padding: 14px 28px; border-radius: 999px; min-height: 44px; cursor: pointer">Envoyer mon avis</button>
+<p style="grid-column: 1 / -1; margin: 0; font-size: 13px; color: #5E6B4A">Les informations servent uniquement à traiter votre avis. Pour en savoir plus : <a href="confidentialite.html">politique de confidentialité</a>.</p>
+</form>
 </section>
 
 <section id="faq" style="max-width: 900px; margin: 0 auto; padding: 96px 24px 0">
