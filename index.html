@@ -80,6 +80,13 @@ a{color:#3F5233}a:hover{color:#2B3A22}
 .diapo-point[aria-current="true"] span{background:#fff}
 @media (prefers-reduced-motion:reduce){.diapo-img{transition:none}}
 </style>
+<style>
+/* Widget vocal discret sur mobile : pastille réduite et liens du pied de page libérés */
+@media (max-width:760px){
+  elevenlabs-convai{transform:scale(.72);transform-origin:bottom right}
+  footer>div{padding-bottom:110px !important}
+}
+</style>
 </head>
 <body>
 <div style="background: #F4EEE1; color: #2B2A22; font-family: 'Work Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.6; position: relative; isolation: isolate">
